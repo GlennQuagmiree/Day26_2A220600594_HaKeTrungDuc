@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "sqlite-lab": {
+      "command": "E:\\CongViec\\AI20K\\Day26-Track3-MCP-tool-integration\\implementation\\venv\\Scripts\\python.exe",
+      "args": [
+        "E:\\CongViec\\AI20K\\Day26-Track3-MCP-tool-integration\\implementation\\mcp_server.py"
+      ]
+    }
+  }
+}
